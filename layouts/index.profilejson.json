@@ -1,0 +1,1 @@
+{{ hugo.Data.profile | jsonify (dict "indent" "  ") }}

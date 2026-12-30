@@ -1,0 +1,48 @@
+{{- $p := hugo.Data.profile -}}
+# {{ $p.name }}
+
+{{ $p.headline }} | {{ $p.location }}
+Email: {{ $p.email }}
+Website: {{ $p.website }}
+GitHub: {{ $p.github }}
+LinkedIn: {{ $p.linkedin }}
+CV (PDF): {{ "cv.pdf" | absURL }}
+Structured JSON: {{ "profile.json" | absURL }}
+
+## Summary
+
+{{ $p.summary }}
+
+## Experience
+
+{{ range $p.experience -}}
+- **{{ .role }}**, {{ .company }} ({{ .dates }}, {{ .location }})
+{{ range .bullets }}  - {{ . }}
+{{ end }}{{ end }}
+## Education
+
+{{ range $p.education -}}
+- **{{ .degree }}**, {{ .school }} ({{ .dates }}, {{ .location }})
+{{ range .details }}  - {{ . }}
+{{ end }}{{ end }}
+## Selected Projects
+
+{{ range $p.projects -}}
+- **{{ .name }}**{{ with .tech }} ({{ . }}){{ end }}{{ with .blog_url }} — {{ . | absURL }}{{ end }}{{ with .github }} — {{ . }}{{ end }}
+{{ range .bullets }}  - {{ . }}
+{{ end }}{{ end }}
+## Patents
+
+{{ range $p.patents -}}
+- {{ .title }} ({{ .number }}) — Inventors: {{ .inventors }}
+{{ end }}
+## Publications
+
+{{ range $p.publications -}}
+- {{ .title }}. {{ .authors }}. {{ .venue }}.{{ with .note }} {{ . }}.{{ end }}
+{{ end }}
+## Blog Posts
+
+{{ range where site.RegularPages "Section" "blog" -}}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }}): {{ .Summary | plainify | chomp }}
+{{ end -}}

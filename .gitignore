@@ -1,5 +1,8 @@
-# Ignore Jekyll interims
-.jekyll-cache/
-.jekyll-metadata
-_site/
+# Hugo build & cache artifacts
+public/
+resources/
+.hugo_build.lock
 
+# Generated CV PDFs (built by Typst in Makefile / CI)
+static/cv.pdf
+static/static/

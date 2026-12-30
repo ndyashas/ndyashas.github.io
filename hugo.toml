@@ -1,0 +1,27 @@
+baseURL = "https://ndyashas.github.io/"
+locale = "en-us"
+title = "Yashas Nagavane Dattatreya"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[outputFormats]
+  [outputFormats.LLMS]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = true
+
+  [outputFormats.PROFILEJSON]
+    mediaType = "application/json"
+    baseName = "profile"
+    isPlainText = true
+    notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "LLMS", "PROFILEJSON"]
+  section = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false

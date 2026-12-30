@@ -1,0 +1,188 @@
+name: "Yashas Nagavane Dattatreya"
+given_name: "Yashas"
+family_name: "Nagavane Dattatreya"
+headline: "Engineer at Stealth Startup"
+location: "Santa Clara, CA"
+email: "ndyashas@gmail.com"
+website: "https://ndyashas.github.io"
+github: "https://github.com/ndyashas"
+github_handle: "ndyashas"
+linkedin: "https://www.linkedin.com/in/ndyashas/"
+linkedin_handle: "in/ndyashas"
+
+summary: >-
+  Microarchitecture and RTL design engineer with an M.S. in Computer Engineering
+  from the University of Southern California. Hands-on builder across the
+  hardware-software stack — from assembly and C/C++ to computer architecture,
+  microarchitecture, RTL design, and performance analysis.
+
+experience:
+  - company: "Meta"
+    role: "Silicon Engineer"
+    dates: "Dec 2025 – Dec 2026"
+    location: "Sunnyvale, CA"
+    bullets: []
+
+  - company: "Rivos Inc."
+    role: "uArch and RTL Design Engineer"
+    dates: "Jun 2023 – Dec 2025"
+    location: "Santa Clara, CA"
+    bullets: []
+
+  - company: "AMD"
+    role: "Intern"
+    dates: "Jan 2023 – May 2023"
+    location: "Los Angeles, CA"
+    bullets: []
+
+  - company: "Google"
+    role: "Hardware Engineering Intern"
+    dates: "May 2022 – Aug 2022"
+    location: "Sunnyvale, CA"
+    bullets: []
+
+  - company: "University of Southern California"
+    role: "Academic & Technical Roles"
+    dates: "Jan 2022 – May 2023"
+    location: "Los Angeles, CA"
+    bullets:
+      - "Mentor for CSCI 356 (Introduction to Computer Systems, Prof. Marco Paolieri, Fall 2022)."
+      - "Grader for EE 457 (Computer Systems Organization, Prof. Gandhi Puvvada, Spring 2022)."
+      - "Student Technical Assistant, USC Information Technology Services (Fall 2021 – Spring 2023)."
+
+  - company: "Centre for Cloud Computing and Big Data, PES University"
+    role: "RTL Design Engineer (Junior Research Fellow)"
+    dates: "Aug 2020 – Jun 2021"
+    location: "Bengaluru, India"
+    bullets:
+      - "Wrote RTL for a 64×64 cached matrix-multiplication accelerator on Intel Stratix 10 FPGA interfaced via Intel CCI-P, achieving 2.5 TFLOPS at 309 MHz."
+      - "Designed recursive high-speed full-cycle LFSRs for caching FIFOs."
+      - "Built a cluster monitoring and control tool (R-LMON) for machine status, login activity, remote reboot/shutdown, and CPU/RAM monitoring."
+
+  - company: "Centre for Cloud Computing and Big Data, PES University"
+    role: "Digital Logic Design Intern"
+    dates: "Feb 2018 – Aug 2020"
+    location: "Bengaluru, India"
+    bullets:
+      - "Wrote RTL for a 16×16 matrix-multiplication accelerator on Intel Arria 10 CPU+FPGA platform."
+      - "Improved FMAX by 60% (250 MHz to 400 MHz) for 204.8 GFLOPS peak — awarded Best Poster Presentation at VLSID 2020."
+
+  - company: "CYRAN AI Solutions (IIT Delhi)"
+    role: "Student Intern"
+    dates: "Jan 2020 – Jun 2020"
+    location: "Delhi, India"
+    bullets:
+      - "Developed ML applications using GANs and CNNs."
+      - "Built software for BUDDHI Kit, India's first AI DIY kit."
+
+  - company: "PES University"
+    role: "Teaching Assistant"
+    dates: "Aug 2019 – Dec 2019"
+    location: "Bengaluru, India"
+    bullets:
+      - "Teaching Assistant for Digital Design and Computer Organization, assisting with lab sessions."
+
+  - company: "NVM Research Lab, IIT Delhi"
+    role: "Summer Intern"
+    dates: "Jun 2019 – Aug 2019"
+    location: "Delhi, India"
+    bullets:
+      - "Investigated image and audio ML architectures (GANs, CNNs, RNNs) using TensorFlow, PyTorch, and Apache MXNet."
+
+education:
+  - school: "University of Southern California"
+    degree: "M.S. in Computer Engineering"
+    dates: "Aug 2021 – May 2023"
+    location: "Los Angeles, CA"
+    details:
+      - "GPA: 4.0 / 4.0 — MS Honors Program (top <5%)"
+      - "Coursework: EE 557 Computer Systems Architecture, EE 577a VLSI System Design, EE 457 Computer Systems Organization, EE 477 MOS VLSI"
+
+  - school: "PES University"
+    degree: "B.Tech in Computer Science and Engineering"
+    dates: "Aug 2016 – Nov 2020"
+    location: "Bengaluru, India"
+    details:
+      - "CGPA: 9.44 / 10 — Specialization in Systems and Core Computing"
+      - "Minor in Electronics and Communication Engineering"
+
+patents:
+  - title: "Elastic Pipelines for Data Processing"
+    number: "Indian Patent Application No. 201941028170"
+    inventors: "Reetinder Sidhu, Vaibhav BV, Yashas Nagavane Dattatreya, Rachana Aithal KR"
+
+  - title: "A System and Method for Real-Time Correction of Collision-Free Flight Paths of Flying Objects"
+    number: "Indian Patent Application No. 201941047692"
+    inventors: "Antony Louis Piriyakumar Douglas, Yashas Nagavane Dattatreya, Vivek Partal, Devashish Satyanarayan Vaishnav"
+
+publications:
+  - title: "Hardware Accelerated Matrix Multiplication using a 400 MHz Systolic Array on a CPU+FPGA Platform"
+    authors: "Reetinder Sidhu, Yashas Nagavane Dattatreya, Vishal Rao, Rachana Aithal, Vennela Katasani, Sneha Rao GR, Vishal S"
+    venue: "33rd International Conference on VLSI Design (VLSID 2020)"
+    note: "Best Poster Paper Award (User Design Track)"
+
+projects:
+  - name: "Salaga-RV"
+    tech: "SystemVerilog | C++ | Verilator | GTKWave"
+    blog_url: "/blog/salaga/"
+    github: "https://github.com/ndyashas/Salaga-RV"
+    bullets:
+      - "Family of RISC-V RV32I cores (single-cycle Eka and 5-stage pipelined Jala) with C++ L1 instruction and data caches simulated via Verilator and debugged in GTKWave."
+
+  - name: "R-LMON"
+    tech: "Bash | Python | JavaScript"
+    github: "https://github.com/SofDevs-Do/R-LMON"
+    bullets:
+      - "Cluster systems monitoring and control tool used at CCBD PES University and AMD Bangalore."
+
+  - name: "5-Stage Pipelined MIPS Processor"
+    tech: "Verilog | ModelSim"
+    bullets:
+      - "Pipelined 5-stage CPU with internally forwarding register file, forwarding unit, and hazard detection unit simulated in ModelSim."
+
+  - name: "Digital Spiking Neuron"
+    tech: "Cadence Virtuoso | SPECTRE"
+    bullets:
+      - "Designed schematic and physical layout of a digital spiking neuron, verified with DRC/LVS, and optimized area-delay product."
+
+  - name: "Recursive Full-Cycle LFSRs & FPGA Regex Matching"
+    tech: "Flo-Hask HLS | Verilog | Vivado | iverilog"
+    bullets:
+      - "Recursive full-cycle LFSRs and NFA-based regular expression matching written in Flo-Hask HLS, verified with iverilog/GTKWave, and tested on PYNQ Zynq FPGA."
+
+  - name: "Third-I v2.0"
+    tech: "C | FUSE"
+    github: "https://github.com/ndyashas/Third-I-v2.0"
+    bullets:
+      - "Linux user-space filesystem implemented in C using FUSE with soft-link and hard-link support."
+
+  - name: "Dhwani"
+    tech: "Python"
+    blog_url: "/blog/dhwani/"
+    github: "https://github.com/ndyashas/Dhwani"
+    bullets:
+      - "Open-source English-to-Indic phonetic transliteration engine written in Python."
+
+skills:
+  - "Microarchitecture"
+  - "RTL Design"
+  - "VLSI"
+  - "SystemVerilog"
+  - "Verilog"
+  - "Computer Architecture"
+  - "FPGA"
+  - "C / C++"
+  - "Assembly"
+  - "Python"
+  - "Verilator"
+  - "Linux"
+
+honors:
+  - "MS Honors Program — University of Southern California (<5% admitted, 4.0 GPA)"
+  - "Best Poster Paper Award (User Design Track) — 33rd VLSID Conference (2020)"
+  - "Prof. CNR Rao Merit Scholarship — PES University"
+  - "Ranked 290 / 170,000 — Karnataka CET Engineering Exam (2016)"
+
+certifications:
+  - "LFD103: A Beginner's Guide to Linux Kernel Development"
+  - "Learning FPGA Development"

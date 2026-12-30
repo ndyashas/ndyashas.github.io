@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- $p := hugo.Data.profile -}}
+  {{- $pageTitle := cond .IsHome (printf "%s — %s" $p.name $p.headline) (printf "%s — %s" .Title $p.name) -}}
+  {{- $description := .Description | default .Summary | default $p.summary -}}
+  <title>{{ $pageTitle }}</title>
+  <meta name="description" content="{{ $description | plainify | chomp }}">
+  <meta name="author" content="{{ $p.name }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="alternate" type="application/rss+xml" title="{{ $p.name }}" href="{{ "index.xml" | absURL }}">
+
+  <meta property="og:title" content="{{ $pageTitle }}">
+  <meta property="og:description" content="{{ $description | plainify | chomp }}">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ $pageTitle }}">
+  <meta name="twitter:description" content="{{ $description | plainify | chomp }}">
+
+  {{ block "structured_data" . }}{{ end }}
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">{{ $p.name }}</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="/"{{ if .IsHome }} aria-current="page"{{ end }}>Profile</a></li>
+          <li><a href="/blog/"{{ if eq .Section "blog" }} aria-current="page"{{ end }}>Blog</a></li>
+          <li><a href="/cv.pdf">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; {{ now.Year }} {{ $p.name }}</span>
+      <ul class="footer-links">
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/cv.pdf">CV (PDF)</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+        <li><a href="/profile.json">profile.json</a></li>
+        <li><a href="/index.xml">RSS</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

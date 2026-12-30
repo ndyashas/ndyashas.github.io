@@ -1,0 +1,46 @@
+{{ define "structured_data" }}
+{{- $p := hugo.Data.profile -}}
+{{- $post := dict
+  "@context" "https://schema.org"
+  "@type" "BlogPosting"
+  "headline" .Title
+  "description" (.Summary | plainify | chomp)
+  "datePublished" (.Date.Format "2006-01-02")
+  "url" .Permalink
+  "author" (dict "@type" "Person" "name" $p.name "url" $p.website)
+-}}
+<script type="application/ld+json">{{ $post | jsonify | safeJS }}</script>
+{{ end }}
+
+{{ define "main" }}
+<article class="article">
+  <header class="article-header">
+    <a class="back-link" href="/blog/">&larr; All blog posts</a>
+    <h1>{{ .Title }}</h1>
+    <div class="article-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+      {{ with .Params.github }}
+      <span>&middot;</span>
+      <a href="{{ . }}" rel="noopener noreferrer">GitHub</a>
+      {{ end }}
+      {{ with .Params.documentation }}
+      <span>&middot;</span>
+      <a href="{{ . }}" rel="noopener noreferrer">Documentation</a>
+      {{ end }}
+    </div>
+    {{ with .Params.tags }}
+    <ul class="tag-list">
+      {{ range . }}<li class="tag">{{ . }}</li>{{ end }}
+    </ul>
+    {{ end }}
+  </header>
+
+  <div class="article-body">
+    {{ .Content }}
+  </div>
+
+  <footer class="article-footer">
+    <a href="/blog/">&larr; Back to Blog</a>
+  </footer>
+</article>
+{{ end }}

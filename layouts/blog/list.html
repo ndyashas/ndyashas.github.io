@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="summary">{{ . }}</p>{{ end }}
+</section>
+
+<ul class="post-list">
+  {{ range .Pages.ByDate.Reverse }}
+  <li class="post-item">
+    <div class="post-item-header">
+      <a class="post-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+    </div>
+    {{ with .Summary }}<p class="post-summary">{{ . }}</p>{{ end }}
+    {{ with .Params.tags }}
+    <ul class="tag-list">
+      {{ range . }}<li class="tag">{{ . }}</li>{{ end }}
+    </ul>
+    {{ end }}
+  </li>
+  {{ end }}
+</ul>
+{{ end }}
